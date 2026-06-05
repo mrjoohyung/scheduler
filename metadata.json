@@ -1,0 +1,6 @@
+{
+  "name": "지안이와 소안이의 알록달록 할 일 관리",
+  "description": "지안이와 소안이가 각자 할 일을 저장하고 체크할 수 있는 귀엽고 알록달록한 맞춤형 할 일 관리 웹앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
